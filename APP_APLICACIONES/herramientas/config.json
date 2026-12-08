@@ -1,0 +1,11 @@
+{
+  "carpeta_app": "C:\\Users\\LENOVO\\Dropbox\\APP_APLICACIONES",
+  "clientes": [
+    { "id": "ISGUS", "nombre": "IS-GUS SRL", "prefijo": "OT-",
+      "archivo": "C:\\Users\\LENOVO\\Dropbox\\PANZOLATTO I\\NUCLEO gestion\\Gestión Productiva por Lote 2026_27.xlsx" },
+    { "id": "GARRO", "nombre": "GARRO CARLOS DANIEL", "prefijo": "GAR-",
+      "archivo": "C:\\Users\\LENOVO\\OneDrive\\Desktop\\GARRO. C\\PLANIFICACION_APLICACIONES.xlsx" },
+    { "id": "MACOR", "nombre": "MACOR GUSTAVO JAVIER", "prefijo": "MAC-",
+      "archivo": "C:\\Users\\LENOVO\\Dropbox\\MACOR GUSTAVO JAVIER\\Gestión Productiva MACOR 2026_27.xlsx" }
+  ]
+}

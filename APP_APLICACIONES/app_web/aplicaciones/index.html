@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Aplicaciones">
+<meta name="theme-color" content="#2b5d34">
+<title>Aplicaciones</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><img src="icons/icon-192.png" width="34" height="34" alt=""><div><b>Aplicaciones</b><small id="datosInfo">Sin datos</small></div></div>
+  <div class="clientes" id="clientes" role="tablist"></div>
+</header>
+
+<main>
+  <section id="v-pend" class="view">
+    <div class="tools"><input type="search" id="q-pend" placeholder="Buscar lote, labor o producto"></div>
+    <div id="l-pend" class="list"></div>
+  </section>
+  <section id="v-real" class="view" hidden>
+    <div class="tools"><input type="search" id="q-real" placeholder="Buscar lote, labor o producto"></div>
+    <div id="l-real" class="list"></div>
+  </section>
+  <section id="v-nueva" class="view" hidden>
+    <form id="f-nueva" class="form" autocomplete="off"></form>
+  </section>
+  <section id="v-sync" class="view" hidden>
+    <div class="card">
+      <h3>Datos de los Excel</h3>
+      <p id="syncDatos" class="muted"></p>
+      <label class="btn ghost file">Importar datos_app.json<input type="file" id="fileDatos" accept=".json,application/json"></label>
+      <p class="hint">Está en Dropbox › APP_APLICACIONES. En la PC se actualiza con “1 - Generar datos para la app”.</p>
+    </div>
+    <div class="card">
+      <h3>Cambios cargados en el celular</h3>
+      <p id="syncCambios"></p>
+      <button class="btn" id="btnExport">Exportar cambios</button>
+      <p class="hint">Guardá el archivo en Dropbox › APP_APLICACIONES › cambios. En la PC, doble clic en “2 - Pasar cambios de la app a los Excel”. Después importá de nuevo datos_app.json.</p>
+      <div id="listaCambios" class="mini"></div>
+      <button class="btn ghost small" id="btnReexport" hidden>Volver a exportar todos (también los ya enviados)</button>
+    </div>
+  </section>
+</main>
+
+<nav class="tabs">
+  <button data-v="pend" class="on"><svg viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>Pendientes<span class="badge" id="bPend"></span></button>
+  <button data-v="real"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Realizadas</button>
+  <button data-v="nueva"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Nueva</button>
+  <button data-v="sync"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-15.5 6.2M3 12A9 9 0 0 1 18.5 5.8M18 2v4h-4M6 22v-4h4"/></svg>Sincronizar<span class="badge" id="bSync"></span></button>
+</nav>
+
+<dialog id="dlg"><div id="dlgBody"></div></dialog>
+<div id="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
